@@ -499,26 +499,9 @@ Calculo del tiempo del algoritmo conversión de imagen a escala de grises parale
 
 Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelización de medio proceso 
 
-| thread | tiempo |
-| ------ | ------ |
-|	50	|	1.946	|
-|	100	|	1.983	|
-|	150	|	1.964	|
-|	200	|	1.978	|
-|	250	|	1.992	|
-|	300	|	1.882	|
-|	350	|	1.969	|
-|	400	|	1.987	|
-|	450	|	1.97	|
-|	500	|	1.956	|
-|	550	|	1.978	|
-|	600	|	1.98	|
-|	650	|	1.992	|
-|	700	|	1.985	|
-|	750	|	1.994	|
-|	800	|	2.003	|
 
-Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelización completa 
+ 
+#### Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelización completa 
 
 | thread | tiempo |
 | ------ | ------ |
