@@ -19,10 +19,10 @@
 | Nube 3        | Thread optimo 50  | Thread optimo 50  | Thread optimo 50  | Thread optimo 50  | Thread optimo 150 |
 | Nube 3        | Tiempo 0.336      | Tiempo 0.236      | Tiempo 0.187      | Tiempo 0.285      | Tiempo 0.307      |
 | Computadora 1 | Thread optimo 400 | Thread optimo 550 | Thread optimo 350 | Thread optimo 400 | Thread optimo 800 |
-| computadora 1 | Tiempo 0.131      | Tiempo 4.459      | Tiempo 5.825      | Tiempo 1.558      | Tiempo 1.581      |
+| Computadora 1 | Tiempo 0.131      | Tiempo 4.459      | Tiempo 5.825      | Tiempo 1.558      | Tiempo 1.581      |
 | Computadora 2 | Thread optimo 200 | Thread optimo 200 | Thread optimo 100 | Thread optimo 300 | Thread optimo 300 |
-| computadora 2 | Tiempo 0.907      | Tiempo 3.747      | Tiempo 5.578      | Tiempo 1.882      | Tiempo 2.196      |
+| Computadora 2 | Tiempo 0.907      | Tiempo 3.747      | Tiempo 5.578      | Tiempo 1.882      | Tiempo 2.196      |
 | Computadora 3 | Thread optimo 300 | Thread optimo 500 | Thread optimo 50  | Thread optimo 50  | Thread optimo 400 |
-| computadora 3 | Tiempo 0.115      | Tiempo 2.072      | Tiempo 2.998      | Tiempo 0.863      | Tiempo 0.97       |
+| Computadora 3 | Tiempo 0.115      | Tiempo 2.072      | Tiempo 2.998      | Tiempo 0.863      | Tiempo 0.97       |
 | Computadora 4 | Thread optimo 450 | Thread optimo 500 | Thread optimo 50  | Thread optimo 50  | Thread optimo 400 |
-| computadora 4 | Tiempo 0.188      | Tiempo 2.172      | Tiempo 3.098      | Tiempo 0.984      | Tiempo 1.07       |
+| Computadora 4 | Tiempo 0.188      | Tiempo 2.172      | Tiempo 3.098      | Tiempo 0.984      | Tiempo 1.07       |
