@@ -1,3 +1,15 @@
+# Resultados
+
+## Imagen después del algoritmo 
+
+#### Resultado del algoritmo escala de grises:
+<img src="https://github.com/JesusBibis/Final_project_multi/blob/a43773a4ed1cc80162d549e538ac458e71815e57/grises.jpg" width = "250">
+
+#### Resultado del algoritmo blurring:
+<img src="https://github.com/JesusBibis/Final_project_multi/blob/a43773a4ed1cc80162d549e538ac458e71815e57/blurring.jpg" width = "250">
+
+## Tabla de comparación 
+
 | Equipo        | Algoritmo 1       | Algoritmo 2       | Algoritmo 3       | Algoritmo 4       | Algoritmo 5       |
 | --------------| ----------------- | ----------------- | ----------------- | ----------------- | ----------------- |
 | Nube 1        | Thread optimo 250 | Thread optimo 150 | Thread optimo 600 | Thread optimo 50  | Thread optimo 50  |
