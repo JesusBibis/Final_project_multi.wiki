@@ -1,5 +1,22 @@
 # Proyecto Final
 
+## Institución 
+
+Instituto Tecnológico de Estudios Superiores de Monterrey
+
+Campus Puebla
+
+## Profesor 
+Dr. Emmanuel Torres Rios
+
+## Integrantes
+
+Jesus Orlando Rodriguez Ramirez A01731627
+
+Carlos Ignacio Villalobos Sanchez A01731558
+
+Jesús Flores Bibiano A01327143
+
 ## Objetivo 
 
 Se probarán 3 diferentes algoritmos en la computadora virtual que ocupen en sus servicios. Deberán de encontrar el número optimo de threads para su ejecución y comparar los resultados con los tiempos obtenidos en cada uno de los equipos de los miembros del equipo.  
