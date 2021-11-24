@@ -782,7 +782,7 @@ Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelizaci
 |	800	|	1.137	|
 
 
-## Resultados
+# Resultados
 
 ## Imagen después del algoritmo 
 
