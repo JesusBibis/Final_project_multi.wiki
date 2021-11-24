@@ -12,7 +12,9 @@ Se probarán 3 diferentes algoritmos en la computadora virtual que ocupen en sus
 
 [* Efecto de blurring o desenfoque](https://github.com/JesusBibis/Final_project_multi/wiki/Código-Efecto-de-blurring-o-desenfoque) 
 
-Con respecto a los últimos dos algoritmos decidimos agrega una variante extra a cada uno. Estos cambios se hicieron buscanod obtener una mejor optimizacion en los codigos a su vez obtener un mejor tiempo al completar estos codigos, lo
+Decidimos hacer dos versiones de los códigos de escala de grises y de blurring, unos donde sólo se paralelizara la escritura de los datos y otro en donde se paralelizara también el procesamiento de la imagen. Esto con el fin de ver como se comporta el código. Esperamos, en general, que el código trabaje mejor cuando tenga dos secciones de paralelización.
+
+Decidimos hacerlo de esta manera ya que ambas secciones son independientes de si mismas, así que podríamos decidir si paralelizar o no una de ellas, y al poder hacer ambas pruebas no descartamos la posibilidad de hacerlo
 
 ## Imagen seleccionada 
 
