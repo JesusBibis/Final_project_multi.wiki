@@ -843,6 +843,8 @@ Resultado del algoritmo blurring:
 
 ![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA5.PNG)
 
+## Conclusión
 
+De acuerdo a los resultados obtenidos podemos concluir que incluso cuando los equipos virtuales poseen características inferiores a las computadoras físicas al ser dedicadas únicamente al procesamiento que es requerido estas dan resultados mejores en cuanto al tiempo que lleva ejecutar una tarea, comparado incluso con una maquina con un sistema operativo similar y en estado reciente de instalación, la interfaz grafica que ofrece este sistema operativo influye en gran medida en los resultados 
 
 
