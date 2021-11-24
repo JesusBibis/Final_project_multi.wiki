@@ -1,0 +1,1 @@
+# Código Efecto de blurring o desenfoque
