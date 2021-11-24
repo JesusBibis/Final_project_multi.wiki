@@ -813,7 +813,36 @@ Resultado del algoritmo blurring:
 | Computadora 4 | Thread optimo 450 | Thread optimo 500 | Thread optimo 50  | Thread optimo 50  | Thread optimo 400 |
 | Computadora 4 | Tiempo 0.188      | Tiempo 2.172      | Tiempo 3.098      | Tiempo 0.984      | Tiempo 1.07       |
 
- 
+## Datos Finales Algoritmo 1
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TA1.PNG)
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA1.PNG)
+
+## Datos Finales Algoritmo 2
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TA2.PNG)
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA2.PNG)
+
+## Datos Finales Algoritmo 3
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TA3.PNG)
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA3.PNG)
+
+## Datos Finales Algoritmo 4
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TA4.PNG)
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA4.PNG)
+
+## Datos Finales Algoritmo 5
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TA5.PNG)
+
+![img](https://github.com/JesusBibis/Final_project_multi/blob/c0ad67b14ea21f5af0ee4d41465e49c2e8c00a2e/TOA5.PNG)
+
 
 
 
