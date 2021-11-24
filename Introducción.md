@@ -6,8 +6,8 @@ Se probarán 3 diferentes algoritmos en la computadora virtual que ocupen en sus
 
 ## Algoritmos implementados 
 
-* Cálculo del área bajo la curva
+[* Cálculo del área bajo la curva](https://github.com/JesusBibis/Final_project_multi/wiki/Código-Calculo-del-área-bajo-la-curva)
 
-* Conversión de una imagen a escala de grises
+[* Conversión de una imagen a escala de grises](https://github.com/JesusBibis/Final_project_multi/wiki/Código-Conversión-de-una-imagen-a-escala-de-grises)
 
-* Efecto de blurring o desenfoque 
+[* Efecto de blurring o desenfoque](https://github.com/JesusBibis/Final_project_multi/wiki/Código-Efecto-de-blurring-o-desenfoque) 
