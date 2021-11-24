@@ -1,8 +1,36 @@
 # Desarrollo
 
+## Maquinas virtuales 
+
+Para conseguir este proyecto se tuvo que investigar el uso de maquinas virtuales creadas en la nube, estas contaban con muchos beneficios para los usuarios, al tener un equipo completamente dedicado se  espera poder mejorar en gran manera los tiempo de ejecución de los diferentes algoritmos. 
+
+Para poder crear estas contamos con diferentes servicios aqui te dejo algunos de los principales: 
+
+[* Google cloud](https://cloud.google.com/?utm_source=google&utm_medium=cpc&utm_campaign=latam-MX-all-es-dr-BKWS-all-all-trial-e-dr-1009897-LUAC0010195&utm_content=text-ad-none-any-DEV_c-CRE_512379899402-ADGP_Hybrid%20%7C%20BKWS%20-%20EXA%20%7C%20Txt%20~%20GCP_General-KWID_43700062784667416-kwd-301173107424&utm_term=KW_google%20cloud-ST_Google%20Cloud&gclid=EAIaIQobChMI0crr4dyv9AIVF2pvBB3zBQpNEAAYASAAEgJc_vD_BwE&gclsrc=aw.ds)
+
+[* Alibaba Cloud](https://us.alibabacloud.com/?utm_key=se_1007723047&utm_content=se_1007723047&gclid=EAIaIQobChMIpKTw8dyv9AIVSW5vBB1nVwvwEAAYASAAEgJLM_D_BwE)
+
+[* Digital Ocean](https://www.digitalocean.com/try/developer-brand?utm_campaign=armx_brand_kw_en_cpc&utm_adgroup=digitalocean_exact_exact&_keyword=digital%20ocean&_device=c&_adposition=&utm_content=conversion&utm_medium=cpc&utm_source=google&gclid=EAIaIQobChMI4_eZ9tyv9AIVoGxvBB1dfwZVEAAYAiAAEgJSq_D_BwE)
+
+[* Microsoft Azure](https://azure.microsoft.com/es-mx/free/search/?&ef_id=EAIaIQobChMIlc3Agt2v9AIVC3xvBB2mpQkREAAYASAAEgIn6vD_BwE:G:s&OCID=AID2200215_SEM_EAIaIQobChMIlc3Agt2v9AIVC3xvBB2mpQkREAAYASAAEgIn6vD_BwE:G:s&gclid=EAIaIQobChMIlc3Agt2v9AIVC3xvBB2mpQkREAAYASAAEgIn6vD_BwE)
+
+[* Oracle Cloud](https://www.oracle.com/mx/cloud/)
+
+Después de una prueba y búsqueda de información decidimos trabajos con
+
+1. Google cloud
+
+2. Alibaba Cloud
+
+3. Digital Ocean
+
+Para ver las especificación de las maquinas virtuales [click aqui](https://github.com/JesusBibis/Final_project_multi/wiki/Equipo)
+
+## Valores variables establecidos
+
 Se desarrollaron prueba con todos los equipo dando un enfoque especial en el numero de thread. Para el muestreo de este proyecto se utilizo un rango de 50 a 800 threads aumentando en 50 cada iteración. 
 
-[Equipos utilizados en este proyecto](https://github.com/JesusBibis/Final_project_multi/wiki/Equipo)
+
 
 ## Pruebas con Nube 1
 
