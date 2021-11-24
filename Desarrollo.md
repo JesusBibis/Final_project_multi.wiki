@@ -28,9 +28,7 @@ Para ver las especificación de las maquinas virtuales [click aqui](https://gith
 
 ## Valores variables establecidos
 
-Se desarrollaron prueba con todos los equipo dando un enfoque especial en el numero de thread. Para el muestreo de este proyecto se utilizo un rango de 50 a 800 threads aumentando en 50 cada iteración. 
-
-
+Se desarrollaron prueba con todos los equipo dando un enfoque especial en el numero de thread. Para el muestreo de este proyecto se utilizo un rango de 50 a 800 threads aumentando en 50 cada iteración. Este rango fue decidido por experiencias previas trabajando con nuestra equipos computacionales, estas demostraron que al superar 800 threads muchas veces los equipos ya no operaban de manera adecuada y al empezar con 50 fue para disminuir las operaciones a realizar dentro de nuestro muestre al ya tener en mente aumentar el numero de algoritmos.  
 
 ## Pruebas con Nube 1
 
