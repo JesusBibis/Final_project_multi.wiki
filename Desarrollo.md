@@ -546,7 +546,7 @@ Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelizaci
 |	750 |	1.994	|
 |	800 |	2.003	|
  
-Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelización completa 
+#### Calculo del tiempo del algoritmo para aplicar un blurr a una imagen paralelización completa 
 
 | thread | tiempo |
 | ------ | ------ |
