@@ -138,6 +138,10 @@ int main(int argc, char *argv[])
   return 0;
 }
 ```
+
+## Código para aplicar un blurr a una imagen paralelización completa
+
+
 ```c
 #include <stdio.h>
 #include <stdlib.h>
