@@ -1,0 +1,1 @@
+# Código Conversión de una imagen a escala de grises
